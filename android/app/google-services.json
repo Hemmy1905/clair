@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "634303726882",
+    "project_id": "hemmy-fad28",
+    "storage_bucket": "hemmy-fad28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634303726882:android:45e5301d70b0588b8f517b",
+        "android_client_info": {
+          "package_name": "com.lune.clair"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGxfKynaDBo_1iwuOhWviiNtED1zcC5SQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
